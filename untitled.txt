@@ -1,0 +1,51 @@
+<section class="category-strip" aria-label="Shop categories">
+  <a href="#shop" data-jump-category="cakes"><span>01</span><strong>Cakes & Desserts</strong><i>↗</i></a>
+  <a href="#shop" data-jump-category="jewellery"><span>02</span><strong>Jewellery & Accessories</strong><i>↗</i></a>
+  <a href="#shop" data-jump-category="candles"><span>03</span><strong>Handmade Candles</strong><i>↗</i></a>
+  <a href="#shop" data-jump-category="flowers"><span>04</span><strong>Flowers & Bouquets</strong><i>↗</i></a>
+</section>
+
+<section class="section story-section" id="about">
+  <div class="story-image"><img src="https://images.unsplash.com/photo-1556217477-d325251ece38?auto=format&fit=crop&w=1000&q=85" alt="Beautifully styled cake and flowers"></div>
+  <div class="story-copy">
+    <p class="eyebrow">A LITTLE ABOUT US</p>
+    <h2>Made for the moments<br><em>you want to remember.</em></h2>
+    <p>Butter &amp; Bliss brings together the joy of beautiful baking and the charm of thoughtful gifting. We love creating sweet treats and carefully chosen details that help you celebrate, surprise and show someone you care.</p>
+    <p>Whether it is a birthday cake, a delicate accessory, a cosy candle or a bouquet, every order is prepared with attention and heart.</p>
+    <a class="text-link underline-link" href="#shop">Find something lovely <span>↗</span></a>
+  </div>
+</section>
+
+<section class="section shop-section" id="shop">
+  <div class="section-heading">
+    <div><p class="eyebrow">THE BUTTER & BLISS COLLECTION</p><h2>Find your <em>favourite.</em></h2></div>
+    <p>Little luxuries, sweet creations<br>and thoughtful gifts for every occasion.</p>
+  </div>
+  <div class="shop-tools">
+    <div class="filters" role="group" aria-label="Filter products">
+      <button class="filter-btn active" data-filter="all">All pieces</button>
+      <button class="filter-btn" data-filter="cakes">Cakes & Desserts</button>
+      <button class="filter-btn" data-filter="jewellery">Jewellery</button>
+      <button class="filter-btn" data-filter="candles">Candles</button>
+      <button class="filter-btn" data-filter="flowers">Flowers</button>
+    </div>
+    <label class="search-box"><span>⌕</span><input id="product-search" type="search" placeholder="Search the collection..." aria-label="Search products"></label>
+  </div>
+  <div class="product-grid" id="product-grid"></div>
+  <p class="price-note">Sample prices are shown in LKR. Final prices and availability can be confirmed when ordering.</p>
+</section>
+
+<section class="cake-banner" id="cake-order">
+  <div class="cake-banner-image"><img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?auto=format&fit=crop&w=1200&q=85" alt="Decorated custom celebration cake"></div>
+  <div class="cake-banner-copy"><p class="eyebrow">A CAKE MADE JUST FOR YOU</p><h2>Your occasion.<br><em>Your kind of cake.</em></h2><p>Tell us what you are celebrating and the little details you have in mind. We will receive your request on WhatsApp and get in touch to confirm.</p><a class="btn btn-gold" href="#cake-form">Create your cake <span>↗</span></a></div>
+</section>
+
+<section class="section cake-form-section" id="cake-form">
+  <div class="form-heading"><p class="eyebrow">CUSTOM CAKE ENQUIRY</p><h2>Let's make it <em>special.</em></h2><p>Share your preferences below. Your request will be sent to Butter &amp; Bliss via WhatsApp.</p></div>
+  <form id="cake-form-element" class="cake-form">
+    <label>Type of cake<select name="cakeType" required><option value="">Choose a cake</option><option>Birthday cake</option><option>Chocolate cake</option><option>Wedding cake</option><option>Cupcakes</option><option>Custom cake</option><option>Other dessert</option></select></label>
+    <label>Size<select name="size" required><option value="">Choose a size</option><option>1 lb</option><option>2 lb</option><option>3 lb</option><option>4 lb</option><option>5 lb or more</option><option>Not sure yet</option></select></label>
+    <label>Flavour<select name="flavour" required><option value="">Choose a flavour</option><option>Chocolate</option><option>Ribbon</option><option>Vanilla</option><option>Butter</option><option>Red velvet</option><option>Other / please advise</option></select></label>
+    <label>Required delivery date<input type="date" name="date" required></label>
+    <label class="full-field">Message on the cake<input type="text" name="message" placeholder="e.g. Happy Birthday!
+
